@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 Hey amelia - How are you ? 
 
 <!--
 **amelia-wright/amelia-wright** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
